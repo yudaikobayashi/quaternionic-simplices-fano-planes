@@ -24,6 +24,8 @@ orthogonal, so the square is 1 + 1 = 2. Divide by 9. ∎
   ([tight-simplex-hp3-25-symmetries](https://github.com/yudaikobayashi/tight-simplex-hp3-25-symmetries)).
 - **Theorem 8.** An equiangular tight frame of d² − d + 1 vectors in C^d has no unitary symmetry of order 2 if d − 1 is not a
   square; its group of unitary symmetries is then solvable. This is similar to Baer's theorem on involutions of projective planes.
+  It contains the classical fact that the numerical multipliers of a planar abelian difference set of non-square order form a
+  group of odd order (Remark 9).
 
 All proofs are by hand and do not use a computer. We did not find Theorems 1, 5 and 8 in the literature, after a short search.
 We do not claim that the existence of simplices of 21 and 49 points is new.

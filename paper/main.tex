@@ -174,7 +174,11 @@ Let $X$ be an equiangular tight frame of $N=d^2-d+1$ vectors in $\C^d$, $d\ge3$,
 \begin{proof}
 Let $g\in U(d)$ represent such an element. We may multiply $g$ by a scalar, so that $g^2=1$; let $s=\tr g$, $|s|<d$. Here $a^2=\frac{d-1}{d^2}$ and $a$ is irrational. As before, $f_+-f_-=\frac Nds$, and as $N\equiv1\pmod d$, $s=0$ and $f_+=f_-$. So $f$ is even. But $N$ is odd, and the points which are not fixed form pairs, so $f$ is odd, a contradiction.
 \end{proof}
-Note that this proof does not use the flatness of $X$. For $d-1=\ell^2$ the argument fails, as $a$ is rational.
+\begin{remark}[Multipliers]
+Let $D$ be a planar difference set of order $n=d-1$ in an abelian group $A$ of order $n^2+n+1$. The restrictions to $D$ of the characters $\chi$ of $A$, divided by $\sqrt d$, are an equiangular tight frame as in Theorem~\ref{thm:complex}. A numerical multiplier $m$ of order $2$ fixes a translate of $D$, and we may take it to be $D$. Then the permutation $x\mapsto mx$ of the coordinates is a unitary map of order $2$ which permutes the frame vectors ($\chi\mapsto\chi^m$). So Theorem~\ref{thm:complex} contains the classical fact that the group of numerical multipliers of a planar abelian difference set has odd order if $n$ is not a square. It extends this fact to all equiangular tight frames with the same parameters, for which no plane is assumed.
+There is a parallel for planes: a projective plane of order $n\equiv2\pmod4$, $n>2$, has no collineation of order $2$ (Hughes), so its collineation group is solvable, again by the Feit--Thompson theorem.
+\end{remark}
+The proof of Theorem~\ref{thm:complex} does not use the flatness of $X$. For $d-1=\ell^2$ the argument fails, as $a$ is rational.
 
 \begin{thebibliography}{9}
 \bibitem{CKM16} H.~Cohn, A.~Kumar and G.~Minton, \emph{Optimal simplices and codes in projective spaces}, Geom. Topol. \textbf{20} (2016), 1289--1357; arXiv:1308.3188.
