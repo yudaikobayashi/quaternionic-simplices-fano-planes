@@ -1,0 +1,186 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\bi}{\mathbf{i}}
+\newcommand{\bj}{\mathbf{j}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\Sp}{\mathrm{Sp}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\cj}[1]{\overline{#1}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\title[Quaternionic simplices from Fano planes]{Quaternionic tight simplices from Fano planes,\\ and their symmetries of order two}
+\author{Yudai Kobayashi}
+\date{}
+\begin{document}
+\begin{abstract}
+We show that four copies of the $7$ equiangular vectors in $\C^3$ given by the Fano plane, placed on the four faces of a tetrahedron, form a tight simplex of $28$ points in $\HH P^3$, for a suitable choice of the coordinates that are multiplied by the quaternion $\bj$ and for \emph{arbitrary} phases. The proof takes a few lines and uses no computer. The first example of $28$ points, which disproved a conjecture of Cohn, Kumar and Minton, was published in December 2026 by itstorque; we show that it belongs to this family. The same construction gives tight simplices of $21$ points in $\HH P^5$ and $49$ points in $\HH P^6$.
+We also show that a symmetry of order $2$ of a maximal tight simplex in $\HH P^{d-1}$, or of one with $2d^2-2d+1$ points, always lifts to an element of $\Sp(d)$ with square $-1$. So the Sylow $2$-subgroups of its symmetry group are cyclic or dihedral. For $25$ points in $\HH P^3$, whose existence is open, the order of the symmetry group divides $48$ or $80$. In the complex case, an equiangular tight frame of $d^2-d+1$ vectors in $\C^d$ has no unitary symmetry of order $2$ if $d-1$ is not a square.
+\end{abstract}
+\maketitle
+\noindent\textit{Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed.}
+
+\section{Introduction}
+Points of $\HH P^{d-1}$ are represented by unit vectors $x\in\HH^d$, up to right multiplication by unit quaternions, with $\ip xy=\sum_c\cj{x_c}y_c$. A set of $N$ points with $|\ip xy|^2=a^2$ for all $x\ne y$ satisfies
+\begin{equation}\label{eq:welch}
+a^2\ge\frac{N-d}{d(N-1)},
+\end{equation}
+and it is a \emph{tight simplex} if equality holds; then $\sum_xxx^*=\frac Nd I$. Always $N\le d(2d-1)$, and for $N=d(2d-1)$ (a \emph{maximal} simplex) $a^2=\frac2{2d+1}$.
+
+Cohn, Kumar and Minton~\cite{CKM16} conjectured, on numerical evidence, that $\HH P^3$ has no tight simplex of $22,\dots,28$ points. Van den Berg~\cite{vdB26} proved this for $26$ and $27$ points. For $28$ points the conjecture is false: an explicit example was published by itstorque~\cite{Its26}, found by a numerical search and verified exactly. That article also mentions that further families of examples, among them a $4$-dimensional one, were found and will be described elsewhere; the family of Theorem~\ref{thm:main}, which also has $4$ parameters, may be the same. What we add is an explanation by Fano planes, which makes the verification immediate, and the other cases of the construction.
+
+\section{Gluing planes}
+Let $k\in\{3,4\}$ and
+\[
+D_3=(1,2,4),\qquad D_4=(0,3,5,6)\qquad\text{in }\Z_7,\qquad \zeta=e^{2\pi\bi/7}.
+\]
+These are the difference sets of the Fano plane and of its complement, with $\lambda=1,2$. Let $B_1,\dots,B_b$ be $k$-subsets of $\{1,\dots,d\}$ such that any two of them have exactly two common elements, and number the elements of each $B_m$, so that a residue $g_{mc}\in D_k$ belongs to each $c\in B_m$. Choose signs $\varepsilon_{mc}\in\F_2$ ($c\in B_m$) with
+\begin{equation}\label{eq:sign}
+\varepsilon_{mc}+\varepsilon_{mc'}+\varepsilon_{nc}+\varepsilon_{nc'}=1\qquad\text{whenever }m\ne n,\ B_m\cap B_n=\{c,c'\},
+\end{equation}
+and arbitrary numbers $u_{mc}\in\C$ with $|u_{mc}|=1$. For $1\le m\le b$ and $t\in\Z_7$ let $x_{m,t}\in\HH^d$ have the coordinates
+\[
+(x_{m,t})_c=\begin{cases}\frac1{\sqrt k}\,u_{mc}\,\zeta^{g_{mc}t}&\varepsilon_{mc}=0,\\[2pt] \frac1{\sqrt k}\,u_{mc}\,\zeta^{-g_{mc}t}\,\bj&\varepsilon_{mc}=1,\end{cases}\quad(c\in B_m),\qquad (x_{m,t})_c=0\quad(c\notin B_m).
+\]
+
+\begin{theorem}\label{thm:main}
+\begin{enumerate}
+\item[(a)] The $7b$ points $x_{m,t}$ satisfy $|\ip xy|^2=2/k^2$ for $x\ne y$.
+\item[(b)] They form a tight simplex exactly for $(k,d,b)=(3,3,1)$, $(4,4,1)$ and
+\begin{align*}
+(3,4,4)&:\quad 28\text{ points in }\HH P^3,\ a^2=\tfrac29;\\
+(4,6,3)&:\quad 21\text{ points in }\HH P^5,\ a^2=\tfrac18;\\
+(4,7,7)&:\quad 49\text{ points in }\HH P^6,\ a^2=\tfrac18.
+\end{align*}
+\item[(c)] In these three cases suitable sets $B_m$ and signs exist.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(a) \emph{Same $m$.} Let $x=x_{m,t}$, $y=x_{m,t'}$ and $s=t'-t\ne0$. If $\varepsilon_{mc}=0$, then $k\,\cj{x_c}y_c=\zeta^{g_{mc}s}$. If $\varepsilon_{mc}=1$, then, as $\cj{z\bj}=-\bj\cj z$ and $\bj z=\cj z\bj$ for $z\in\C$, again $k\,\cj{x_c}y_c=-\bj\,\zeta^{-g_{mc}s}\,\bj=\zeta^{g_{mc}s}$. So $k\ip xy=\sum_{g\in D_k}\zeta^{gs}$, and since $D_k$ is a difference set, the square of the absolute value of this sum is $k-\lambda=2$.
+
+\emph{Different $m,n$.} Let $B_m\cap B_n=\{c,c'\}$, $x=x_{m,t}$, $y=x_{n,t'}$. Then $k\ip xy$ is the sum of the two unit quaternions $k\,\cj{x_c}y_c$ and $k\,\cj{x_{c'}}y_{c'}$. The first lies in $\C$ if $\varepsilon_{mc}+\varepsilon_{nc}=0$ and in $\C\bj$ otherwise, and similarly for the second. By~\eqref{eq:sign} one of them lies in $\C$ and the other in $\C\bj$. These planes are orthogonal, so $k^2|\ip xy|^2=1+1=2$.
+
+(b) With $N=7b$, equality in~\eqref{eq:welch} is $2d(N-1)=k^2(N-d)$. For $k=3$ this is $b(9-2d)=d$, with the solutions $(d,b)=(3,1),(4,4)$; for $k=4$ it is $b(8-d)=d$, with $d\ge4$, and the solutions are $(4,1),(6,3),(7,7)$.
+
+(c) For $d=4$, $k=3$ take the four $3$-subsets; for $d=6$ the complements of three disjoint pairs; for $d=7$ the complements of the lines of the Fano plane. Any two of these sets have two common elements. In Table~\ref{tab:signs} the elements $c$ with $\varepsilon_{mc}=1$ are underlined, and~\eqref{eq:sign} says that for any two rows the number of underlinings of their two common elements, counted in both rows, is odd.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lll}
+\toprule
+$28$ points, $d=4$&$21$ points, $d=6$&$49$ points, $d=7$\\\midrule
+$2\;3\;4$&$1\;\underline2\;3\;\underline4$&$3\;5\;6\;7$\\
+$1\;3\;\underline4$&$1\;2\;5\;\underline6$&$1\;4\;6\;\underline7$\\
+$1\;\underline2\;4$&$3\;4\;5\;6$&$1\;2\;\underline5\;7$\\
+$1\;2\;\underline3$&&$1\;\underline2\;3\;\underline6$\\
+&&$2\;3\;\underline4\;\underline7$\\
+&&$1\;\underline3\;\underline4\;5$\\
+&&$2\;4\;5\;\underline6$\\\bottomrule
+\end{tabular}
+\caption{The sets $B_m$; the underlined coordinates are those multiplied by $\bj$.}\label{tab:signs}
+\end{table}
+
+For example, with all phases equal to $1$ the $28$ points are, up to the factor $1/\sqrt3$,
+\[
+(0,\zeta^t,\zeta^{2t},\zeta^{4t}),\quad(\zeta^t,0,\zeta^{2t},\zeta^{-4t}\bj),\quad(\zeta^t,\zeta^{-2t}\bj,0,\zeta^{4t}),\quad(\zeta^t,\zeta^{2t},\zeta^{-4t}\bj,0)\qquad(t\in\Z_7).
+\]
+Each of the four sets of $7$ points lies in a complex projective plane $\C P^2$ and is the equiangular tight frame of $7$ vectors in $\C^3$ belonging to the projective plane of order $2$.
+
+\begin{remark}[Parameters]
+For $28$ points there are $12$ phases. Right multiplication of the points of a block by a unit complex number and left multiplication by diagonal unitary matrices change them by an $8$-dimensional group which acts with finite stabilisers, so $4$ parameters remain. In numerical examples with random phases the solutions of the equations $|\ip xy|^2=\frac29$ near the given one have a tangent space of dimension $4$ modulo $\Sp(4)$ (\texttt{code/check-numeric.py}).
+\end{remark}
+
+\begin{remark}[Other block sizes]
+Suppose that a flat equiangular tight frame of $n$ vectors in $\C^k$ is used in each block. Its squared angle is $\frac{n-k}{k(n-1)}$, and this is $\frac2{k^2}$ if and only if $n(k-2)=k^2-2$, that is, $k-2$ divides $2$. So $(k,n)=(3,7),(4,7)$ are the only possibilities for this construction. We do not claim that the existence of tight simplices of $21$ and $49$ points is new; $49$ points in $\C P^6\subset\HH P^6$ are known (a SIC in dimension $7$).
+\end{remark}
+
+\begin{proposition}\label{prop:published}
+The $28$ points published in~\cite{Its26} are congruent to a member of the family of Theorem~\ref{thm:main}.
+\end{proposition}
+\begin{proof}
+They are the vectors $\delta^tv$, $t\in\Z_7$, $\delta=\operatorname{diag}(1,\zeta,\zeta^2,\zeta^3)$, for the four seeds
+\begin{gather*}
+(1+\bi,0,1-\bk,1-\bk),\quad(-1+\bi,1-\bk,0,1-\bk),\\(-1-\bi,1-\bk,\bj-\bi,0),\quad(0,1-\bk,-1+\bk,\bi-\bj).
+\end{gather*}
+Multiply all seeds on the right by $\frac12(1+\bk)$, and then the first coordinate on the left by $\cj w$, $w=\frac12(1+\bi-\bj+\bk)$; the second map is in $\Sp(4)$ and commutes with $\delta$. The seeds become
+\[
+(1,0,1,1),\quad(-\bj,1,0,1),\quad(-1,1,\bj,0),\quad(0,1,-1,-\bj).
+\]
+All entries are in $\C\cup\C\bj$, and the entries in $\C\bj$ are at the places $(2,1),(3,3),(4,4)$ (seed, coordinate). For this pattern~\eqref{eq:sign} is checked directly. In the four blocks the exponents of $\zeta$, with the sign changed at the entries in $\C\bj$, are $\{0,2,3\}$, $\{0,1,3\}$, $\{0,1,-2\}$, $\{1,2,-3\}$. All four are difference sets in $\Z_7$, that is, images of $D_3$ under maps $g\mapsto\pm g+h$, and the proof of Theorem~\ref{thm:main}(a) applies word for word. (The translation $h$ is a right multiplication of the points of the block, and the sign is a renumbering $t\mapsto-t$.)
+\end{proof}
+
+The programs in \texttt{code/} check Theorem~\ref{thm:main} for all three cases and Proposition~\ref{prop:published} in exact arithmetic in $\Z[\zeta_{28}]$. The proofs do not depend on them.
+
+\section{Symmetries of order two}
+For a finite set $X$ of points of $\HH P^{d-1}$ let $\Aut(X)$ be its stabiliser in $\Sp(d)/\{\pm1\}$. The \emph{endpoint} simplices are the tight simplices of $N=2d^2-2d+1$ points, the largest possible number below $d(2d-1)$~\cite{vdB26}. For $d\ge3$ the projections $xx^*$ of an endpoint simplex are a basis of $\mathbb R I\oplus V_{\rm off}$ for a unique orthonormal frame of $\HH^d$, where $V_{\rm off}$ is the space of Hermitian matrices with zero diagonal in this frame~\cite{Kob26}. For a maximal simplex the $xx^*$ are a basis of the space $\mathrm{Herm}_d(\HH)$ of all Hermitian matrices.
+
+\begin{theorem}\label{thm:inv}
+Let $X$ be a maximal tight simplex in $\HH P^{d-1}$, $d\ge2$, or an endpoint simplex, $d\ge3$. Let $g\in\Sp(d)$ represent an element of order $2$ of $\Aut(X)$. Then $g^2=-1$.
+\end{theorem}
+\begin{proof}
+Otherwise $g^2=1$, $g\ne\pm1$. Let $s$ be the real trace of $g$, the difference of the multiplicities of the eigenvalues $1$ and $-1$; so $|s|\le d-2$. As $g$ is Hermitian, $\ip x{gx}$ is real for all $x\in X$. It does not change if $x$ is multiplied on the right by a unit quaternion. It is $\pm1$ if $g$ fixes the point $x$, and $\pm a$ otherwise. From $\sum_xxx^*=\frac NdI$ we get
+\begin{equation}\label{eq:sum}
+\sum_{x\in X}\ip x{gx}=\frac Nd\,s .
+\end{equation}
+Here
+\[
+a^2=\frac2{2d+1}=\frac{2(2d+1)}{(2d+1)^2}\quad\text{or}\quad a^2=\frac{2d-1}{2d^2}=\frac{4d-2}{(2d)^2}
+\]
+in the two cases. The numerators on the right are $\equiv2\pmod4$, so they are not squares, and $a$ is irrational. As the right side of~\eqref{eq:sum} is rational, the terms $\pm a$ cancel. So if $f_+$ and $f_-$ are the numbers of fixed points $x$ with $\ip x{gx}=1$ and $-1$, then $f_+-f_-=\frac Nds$, and $f=f_++f_-\ge\frac Nd|s|$.
+
+The map $h\mapsto ghg^*$ has on $\mathrm{Herm}_d(\HH)$ the trace $p(2p-1)+q(2q-1)-4pq=2s^2-d$, where $p,q$ are the two multiplicities.
+
+\emph{Maximal simplices.} The number of fixed points is the trace of $g$ on a space with basis $\{xx^*\}$, so $f=2s^2-d$, and $\frac Nd=2d-1$. Hence $2s^2-(2d-1)|s|-d=(2|s|+1)(|s|-d)\ge0$, that is, $|s|\ge d$, a contradiction.
+
+\emph{Endpoint simplices.} As $\frac Nds$ is an integer and $N\equiv1\pmod d$, $d$ divides $s$, so $s=0$. By uniqueness $g$ permutes the elements of the frame; let $t\ge0$ be the number of those it fixes. Then $t$ is the trace of $g$ on the span of the projections to the frame elements, and on $\mathbb RI\oplus V_{\rm off}$ the trace is $f=(2s^2-d)-t+1=1-d-t<0$, a contradiction.
+\end{proof}
+
+\begin{corollary}\label{cor:sylow}
+Let $X$ be as in Theorem~\ref{thm:inv} and let $\hat G\subset\Sp(d)$ be the preimage of $\Aut(X)$. Then $-1$ is the only element of order $2$ of $\hat G$. The Sylow $2$-subgroups of $\hat G$ are cyclic or generalised quaternion groups, and those of $\Aut(X)$ are cyclic or dihedral (including $\Z_2\times\Z_2$).
+\end{corollary}
+\begin{proof}
+$\hat G$ is finite, because $X$ spans enough of $\mathrm{Herm}_d(\HH)$ (in the endpoint case an element which fixes all points of $X$ acts trivially on $V_{\rm off}$, which generates $\mathrm{Herm}_d(\HH)$ as a Jordan algebra). If $g\in\hat G$ has order $2$ and $g\ne-1$, then $g$ represents an element of order $2$ of $\Aut(X)$ and $g^2=1$, contrary to Theorem~\ref{thm:inv}. A finite $2$-group with only one element of order $2$ is cyclic or a generalised quaternion group. Now divide by $\{\pm1\}$.
+\end{proof}
+An example is the simplex of $6$ points in $\HH P^1$, with $\Aut(X)\cong A_6$ and $\hat G\cong 2\cdot A_6=\mathrm{SL}(2,9)$.
+
+\begin{corollary}\label{cor:25}
+Let $X$ be a tight simplex of $25$ points in $\HH P^3$ (whether one exists is not known). Then $|\Aut(X)|$ divides $48$ or $80$.
+\end{corollary}
+\begin{proof}
+Let $G=\Aut(X)$ and let $K$ be the subgroup fixing the four elements of the frame; $G/K$ is isomorphic to a subgroup of $S_4$. By~\cite{Kob26b}, $|K|\in\{1,2,4,5,10\}$, and $|K|=4$ only for $K\cong\Z_2^2$. Let $P$ be a Sylow $2$-subgroup of $G$. It is cyclic or dihedral, and $P\cap K$ is normal in $P$ with $|P/(P\cap K)|\le8$. If $P\cap K\cong\Z_2^2$, then $P$ is dihedral with a normal subgroup $\Z_2^2$, so $|P|\le8$. Otherwise $|P\cap K|\le2$ and $|P|\le16$. So $|P|$ divides $16$. If $5\nmid|G|$, then $|G|$ divides $16\cdot3=48$.
+
+Let $5\mid|G|$. An element $h$ of order $5$ lies in $K$, $|G|_5=5$, $\langle h\rangle$ is normal in $G$ (it is characteristic in $K$), and by~\cite{Kob26b} $h$ has a lift whose four diagonal entries are conjugate to $\eta,\eta,\eta^2,\eta^2$, $\eta=e^{2\pi\bi/5}$. If $g\in G$ then $ghg^{-1}$ is a power of $h$, so $g$ preserves the partition of the four coordinates into the two pairs with conjugate entries. So $G/K$ is a subgroup of the dihedral group of order $8$, $3$ does not divide $|G|$, and $|G|$ divides $16\cdot5=80$.
+\end{proof}
+In~\cite{Kob26b} it was shown that $|\Aut(X)|$ divides $96$ or $240$.
+
+The complex case is similar to a theorem of Baer, by which an involution of a projective plane whose order is not a square is a perspectivity.
+\begin{theorem}\label{thm:complex}
+Let $X$ be an equiangular tight frame of $N=d^2-d+1$ vectors in $\C^d$, $d\ge3$, and suppose that $d-1$ is not a square. Then no element of order $2$ of $\mathrm{PU}(d)$ maps $X$ (as a set of points of $\C P^{d-1}$) to itself. So the group of all elements of $\mathrm{PU}(d)$ preserving $X$ has odd order, and it is solvable by the Feit--Thompson theorem.
+\end{theorem}
+\begin{proof}
+Let $g\in U(d)$ represent such an element. We may multiply $g$ by a scalar, so that $g^2=1$; let $s=\tr g$, $|s|<d$. Here $a^2=\frac{d-1}{d^2}$ and $a$ is irrational. As before, $f_+-f_-=\frac Nds$, and as $N\equiv1\pmod d$, $s=0$ and $f_+=f_-$. So $f$ is even. But $N$ is odd, and the points which are not fixed form pairs, so $f$ is odd, a contradiction.
+\end{proof}
+Note that this proof does not use the flatness of $X$. For $d-1=\ell^2$ the argument fails, as $a$ is rational.
+
+\begin{thebibliography}{9}
+\bibitem{CKM16} H.~Cohn, A.~Kumar and G.~Minton, \emph{Optimal simplices and codes in projective spaces}, Geom. Topol. \textbf{20} (2016), 1289--1357; arXiv:1308.3188.
+\bibitem{Its26} itstorque (GitHub user name), \emph{A 28-point tight simplex in $\HH P^3$}, blog post, December 2026, \url{https://github.com/itstorque/itstorque.github.io}, directory \texttt{\_blog\_posts/2026\_12\_21\_hp3\_tight\_simplex}.
+\bibitem{Kob26} Y.~Kobayashi, \emph{Tight simplices at the end of the gap are flat, with explicit simplices in $\HH P^2$ and $\mathbb OP^2$}, 2026, \url{https://github.com/yudaikobayashi/endpoint-tight-simplices-flat}.
+\bibitem{Kob26b} Y.~Kobayashi, \emph{Symmetries of a tight simplex of 25 points in $\HH P^3$}, 2026, \url{https://github.com/yudaikobayashi/tight-simplex-hp3-25-symmetries}.
+\bibitem{vdB26} F.~G.~A.~van den Berg, \emph{Why the second largest tight simplex does not occur: a proof of two conjectures of Cohn, Kumar and Minton}, Zenodo (2026), doi:10.5281/zenodo.24657236.
+\end{thebibliography}
+\end{document}

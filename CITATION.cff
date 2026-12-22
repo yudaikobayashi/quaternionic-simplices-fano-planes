@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below (attribution is required)."
+title: "Quaternionic tight simplices from Fano planes, and their symmetries of order two"
+type: software
+authors:
+  - family-names: "Kobayashi"
+    given-names: "Yudai"
+    alias: "yudaikobayashi"
+date-released: 2026-12-23
+url: "https://github.com/yudaikobayashi/quaternionic-simplices-fano-planes"
+abstract: "Four Fano planes on the faces of a tetrahedron give a 4-parameter family of tight simplices of 28 points in HP^3; the same construction gives 21 points in HP^5 and 49 points in HP^6. Symmetries of order 2 of maximal and endpoint quaternionic tight simplices lift to elements of Sp(d) with square -1. Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed."
+license: CC-BY-4.0

@@ -1,0 +1,4 @@
+random phases 0 : max error of |<x,y>|^2 = 9.2e-16 , tangent dimension modulo Sp(4): 4 , smallest nonzero singular value 2.2e-02
+random phases 1 : max error of |<x,y>|^2 = 6.1e-16 , tangent dimension modulo Sp(4): 4 , smallest nonzero singular value 2.5e-02
+random phases 2 : max error of |<x,y>|^2 = 6.4e-16 , tangent dimension modulo Sp(4): 4 , smallest nonzero singular value 2.9e-02
+Theorem 5, signature arithmetic for 2 <= d < 200: ok

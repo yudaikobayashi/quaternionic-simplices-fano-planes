@@ -1,0 +1,8 @@
+pattern for the Fano complement: [((2, 4, 5, 6), '0000'), ((0, 3, 5, 6), '0001'), ((0, 1, 4, 6), '0010'), ((0, 1, 2, 5), '0101'), ((1, 2, 3, 6), '0011'), ((0, 2, 3, 4), '0110'), ((1, 3, 4, 5), '0001')]
+four Fano planes, phases zero N 28 d 4 : all squared overlaps 2/9 = (N-d)/(d(N-1))
+four Fano planes, phases random N 28 d 4 : all squared overlaps 2/9 = (N-d)/(d(N-1))
+three blocks, phases zero N 21 d 6 : all squared overlaps 2/16 = (N-d)/(d(N-1))
+three blocks, phases random N 21 d 6 : all squared overlaps 2/16 = (N-d)/(d(N-1))
+Fano complement, phases zero N 49 d 7 : all squared overlaps 2/16 = (N-d)/(d(N-1))
+Fano complement, phases random N 49 d 7 : all squared overlaps 2/16 = (N-d)/(d(N-1))
+published example, monomial form N 28 d 4 : all squared overlaps 2/9 = (N-d)/(d(N-1))
