@@ -27,7 +27,12 @@ orthogonal, so the square is 1 + 1 = 2. Divide by 9. ∎
   It contains the classical fact that the numerical multipliers of a planar abelian difference set of non-square order form a
   group of odd order (Remark 9).
 
-All proofs are by hand and do not use a computer. We did not find Theorems 1, 5 and 8 in the literature, after a short search.
+- **Proposition 10.** Not all 28-point simplices come from Fano planes. Two more: the orbits (7 + 21 points) of a group
+  Z7⋊Z3, lying in a 1-parameter family, and the orbit of the extraspecial group of order 27 plus one fixed point (rigid).
+  A Fano member has at least 140 subsets of 4 points in a quaternionic hyperplane; these have 0 and 9. Checked exactly by
+  computer (the hyperplane counts numerically).
+
+All proofs except that of Proposition 10 are by hand and do not use a computer. We did not find Theorems 1, 5 and 8 in the literature, after a short search.
 We do not claim that the existence of simplices of 21 and 49 points is new.
 
 > Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed.
@@ -37,6 +42,8 @@ We do not claim that the existence of simplices of 21 and 49 points is new.
 - `paper/main.pdf`, `paper/main.tex` — the note.
 - `code/check-exact.py` — Theorem 1 in all three cases and Proposition 4, in exact arithmetic in Z[ζ_28] (Python 3, no packages).
 - `code/check-numeric.py` — random phases, dimension of the family, signature arithmetic for Theorem 5 (NumPy).
+- `code/check-orbit-7-21.py`, `code/check-orbit-27.py` (+ `orbit-27-data.txt`) — Proposition 10, exact (Python 3, no packages).
+- `code/hyperplane-count.py` — the hyperplane counts 140, 0, 9 (NumPy).
 - `code/*.out` — their outputs.
 
 ## License
