@@ -27,7 +27,7 @@
 \date{}
 \begin{document}
 \begin{abstract}
-We show that four copies of the $7$ equiangular vectors in $\C^3$ given by the Fano plane, placed on the four faces of a tetrahedron, form a tight simplex of $28$ points in $\HH P^3$, for a suitable choice of the coordinates that are multiplied by the quaternion $\bj$ and for \emph{arbitrary} phases. The proof takes a few lines and uses no computer. The first example of $28$ points, which disproved a conjecture of Cohn, Kumar and Minton, was published in December 2026 by itstorque; we show that it belongs to this family. The same construction gives tight simplices of $21$ points in $\HH P^5$ and $49$ points in $\HH P^6$. We also give two simplices of $28$ points which are not in the family, with symmetry groups $\Z_7\rtimes\Z_3$ and of order $27$.
+We show that four copies of the $7$ equiangular vectors in $\C^3$ given by the Fano plane, placed on the four faces of a tetrahedron, form a tight simplex of $28$ points in $\HH P^3$, for a suitable choice of the coordinates that are multiplied by the quaternion $\bj$ and for \emph{arbitrary} phases. The proof takes a few lines and uses no computer. The first example of $28$ points, which disproved a conjecture of Cohn, Kumar and Minton, was published in December 2026 by itstorque; we show that it belongs to this family. The same construction gives tight simplices of $21$ points in $\HH P^5$ and $49$ points in $\HH P^6$. We also give two simplices of $28$ points which are not in the family, with symmetry groups $\Z_7\rtimes\Z_3$ and of order $27$, and we show that a simplex of $28$ points with $7$ points in a complex projective plane has the shape of the family: four blocks of $7$ points on the faces of a tetrahedron.
 We also show that a symmetry of order $2$ of a maximal tight simplex in $\HH P^{d-1}$, or of one with $2d^2-2d+1$ points, always lifts to an element of $\Sp(d)$ with square $-1$. So the Sylow $2$-subgroups of its symmetry group are cyclic or dihedral. For $25$ points in $\HH P^3$, whose existence is open, the order of the symmetry group divides $48$ or $80$. In the complex case, an equiangular tight frame of $d^2-d+1$ vectors in $\C^d$ has no unitary symmetry of order $2$ if $d-1$ is not a square.
 \end{abstract}
 \maketitle
@@ -194,6 +194,38 @@ The orbits of $x$ and $y$, of $7$ and $21$ points, form a tight simplex of $28$ 
 \end{proposition}
 The equalities $|\ip uv|^2=\frac29$ were checked in exact arithmetic, for all $378$ pairs in (a) and for the $26$ elements $g\ne1$ of $G$ in (b) (\texttt{code/check-orbit-7-21.py}, \texttt{code/check-orbit-27.py}). Numerically, no $4$ points of (a) and exactly $9$ subsets of $4$ points of (b) lie in a hyperplane, with a clear gap to the next singular value (\texttt{code/hyperplane-count.py}). So the three are pairwise not congruent. Numerically, (a) lies in a family of dimension $1$, through which the symmetry group $\Z_7\rtimes\Z_3$ is kept, and its symmetry group at the given point has order $42$; (b) is rigid, with symmetry group of order $27$. A search over all cyclic symmetry types with free orbits and fixed points found tight simplices of $28$ points in $\HH P^3$ only of these three kinds, and none of $22,\dots,25$ points.
 
+\section{Which simplices of 28 points come from Fano planes}\label{sec:sections}
+\begin{proposition}\label{prop:section}
+Let $X$ be a tight simplex of $28$ points in $\HH P^3$, let $H\subset\HH^4$ be a hyperplane with unit normal vector $e$, and let $Y$ be the set of points of $X$ in $H$.
+\begin{enumerate}
+\item[(a)] $|Y|\le7$. If $|Y|=7$, then $Y$ is a tight simplex in $H$, and $|\ip ex|^2=\frac13$ for all $x\in X\setminus Y$.
+\item[(b)] If $|Y|=7$ and $Y$ lies in a complex projective plane, then there is an orthonormal basis $e_1,\dots,e_4$ such that every point of $X$ has exactly one coordinate $0$ and three coordinates of absolute value $\frac1{\sqrt3}$, and each of the four hyperplanes $e_c^\perp$ contains exactly $7$ points.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) Let $k=|Y|$ and $S=\sum_{y\in Y}yy^*$, a Hermitian map of $H$. From $\tr S^2\ge\frac13(\tr S)^2$ we get $k+\frac29k(k-1)\ge\frac{k^2}3$, that is, $k\le7$, with equality only for $S=\frac73I$. In this case let $x\in X\setminus Y$ and let $x_H$ be its component in $H$. Then $\frac73|x_H|^2=\sum_{y}|\ip yx|^2=\frac{14}9$, so $|x_H|^2=\frac23$.
+
+(b) The equiangular tight frame of $7$ vectors in $\C^3$ is unique (Sz\"oll\H{o}si~\cite{Szo14}, Proposition~4.2). So we may choose coordinates in which $Y$ consists of the vectors $y_t=\frac1{\sqrt3}(\zeta^t,\zeta^{2t},\zeta^{4t},0)$, $t\in\Z_7$. Let $x\in X\setminus Y$ and write the first three coordinates of $\sqrt{3/2}\,x$ as $\alpha_c+\beta_c\bj$ with $\alpha_c,\beta_c\in\C$. Put $u_c=(\alpha_c,\beta_c)\in\C^2$; by (a) $\sum_c|u_c|^2=1$. Then
+\[
+1=\tfrac92|\ip{y_t}x|^2=1+2\,\mathrm{Re}\bigl(\zeta^{-t}\ip{u_1}{u_2}+\zeta^{-3t}\ip{u_1}{u_3}+\zeta^{-2t}\ip{u_2}{u_3}\bigr)
+\]
+for all $t\in\Z_7$. The functions $\zeta^{\pm t},\zeta^{\pm2t},\zeta^{\pm3t}$ of $t$ are linearly independent, so $u_1,u_2,u_3$ are pairwise orthogonal in $\C^2$, and one of them is $0$. So each of the $21$ points of $X\setminus Y$ lies in one of the three hyperplanes $e_c^\perp$, $c=1,2,3$. These contain no point of $Y$, and at most $7$ points each by (a). So each contains exactly $7$ points, and no point lies in two of them. By (a), applied to all four hyperplanes, the nonzero coordinates have absolute value $\frac1{\sqrt3}$.
+\end{proof}
+In particular such an $X$ has at least $140$ subsets of $4$ points in a hyperplane, as in the family of Theorem~\ref{thm:main}. Numerically more seems to be true: every simplex with $7$ points in a hyperplane that we found belongs to this family.
+
+\subsection*{Three families}
+For $28$ points Theorem~\ref{thm:main} leaves the numbering of $D_3$ in each block free, and different numberings give different families. The numbering of a block is an identification of its three coordinates with $1,2,4$, and it has an orientation: two numberings have the same orientation if they differ by a cyclic permutation. Let $o=(o_2,o_3,o_4)\in\F_2^3$ be the orientations in the last three blocks of Table~\ref{tab:signs} relative to the first, $0$ meaning equal.
+\begin{proposition}\label{prop:three}
+For all choices of the phases, the group of those diagonal matrices with entries in $\langle\zeta\rangle$ which map each of the four blocks to itself has order
+\[
+1\text{ for }o\in\{000,011,110\},\qquad 7\text{ for }o\in\{001,010,100,111\},\qquad 49\text{ for }o=101 .
+\]
+\end{proposition}
+\begin{proof}
+The matrix $\operatorname{diag}(\zeta^{a_c})$ maps the point $x_{m,t}$ to $x_{m,t+\tau_m}$ for all $t$ if and only if $a_c=(-1)^{\varepsilon_{mc}}(g_{mc}\tau_m+s_m)$ for $c\in B_m$ and some $s_m$; the factor $\zeta^{s_m}$ is multiplied to the point from the right. These are $12$ linear equations over $\F_7$ for the $12$ unknowns $a_c,\tau_m,s_m$. If $a=0$, then $\tau_m=s_m=0$ for all $m$. So the group has order $7^k$, where $k$ is the dimension of the space of solutions. The program \texttt{code/numberings.py} computes $k$ for all $6^4$ numberings.
+\end{proof}
+The example after Table~\ref{tab:signs} has $o=000$. Numerically, for general phases these groups are the full symmetry groups, and each type gives a component of dimension $4$ of the space of tight simplices modulo $\Sp(4)$; no point common to two of the components was found. Together with the two examples of Section~\ref{sec:other} the tight simplices of $28$ points known to us form, up to congruence, three $4$-dimensional families, one curve and one isolated point. We do not know whether there are others: random searches without prescribed symmetry did not converge to a solution.
+
 \begin{thebibliography}{9}
 \bibitem{CKM16} H.~Cohn, A.~Kumar and G.~Minton, \emph{Optimal simplices and codes in projective spaces}, Geom. Topol. \textbf{20} (2016), 1289--1357; arXiv:1308.3188.
 \bibitem{Ho93} C.~Y.~Ho, \emph{Planar Singer groups and groups of multipliers}, RIMS K\^oky\^uroku \textbf{840} (1993), 65--69.
@@ -201,6 +233,7 @@ The equalities $|\ip uv|^2=\frac29$ were checked in exact arithmetic, for all $3
 \bibitem{JS} D.~Jungnickel and B.~Schmidt, \emph{Difference sets: an update}, in: Geometry, Combinatorial Designs and Related Structures, Cambridge University Press, 1997, 89--112.
 \bibitem{Kob26} Y.~Kobayashi, \emph{Tight simplices at the end of the gap are flat, with explicit simplices in $\HH P^2$ and $\mathbb OP^2$}, 2026, \url{https://github.com/yudaikobayashi/endpoint-tight-simplices-flat}.
 \bibitem{Kob26b} Y.~Kobayashi, \emph{Symmetries of a tight simplex of 25 points in $\HH P^3$}, 2026, \url{https://github.com/yudaikobayashi/tight-simplex-hp3-25-symmetries}.
+\bibitem{Szo14} F.~Sz\"oll\H{o}si, \emph{All complex equiangular tight frames in dimension 3}, arXiv:1402.6429 (2014).
 \bibitem{vdB26} F.~G.~A.~van den Berg, \emph{Why the second largest tight simplex does not occur: a proof of two conjectures of Cohn, Kumar and Minton}, Zenodo (2026), doi:10.5281/zenodo.24657236.
 \end{thebibliography}
 \end{document}

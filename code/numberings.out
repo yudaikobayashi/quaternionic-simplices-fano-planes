@@ -1,0 +1,9 @@
+all 6^4 numberings, nullity: number {0: 486, 1: 648, 2: 162}
+orientation of blocks 2,3,4 relative to block 1 reversed: [0, 0, 0] -> order of the diagonal group [1]
+orientation of blocks 2,3,4 relative to block 1 reversed: [0, 0, 1] -> order of the diagonal group [7]
+orientation of blocks 2,3,4 relative to block 1 reversed: [0, 1, 0] -> order of the diagonal group [7]
+orientation of blocks 2,3,4 relative to block 1 reversed: [0, 1, 1] -> order of the diagonal group [1]
+orientation of blocks 2,3,4 relative to block 1 reversed: [1, 0, 0] -> order of the diagonal group [7]
+orientation of blocks 2,3,4 relative to block 1 reversed: [1, 0, 1] -> order of the diagonal group [49]
+orientation of blocks 2,3,4 relative to block 1 reversed: [1, 1, 0] -> order of the diagonal group [1]
+orientation of blocks 2,3,4 relative to block 1 reversed: [1, 1, 1] -> order of the diagonal group [7]
