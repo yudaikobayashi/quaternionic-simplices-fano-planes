@@ -36,8 +36,9 @@ orthogonal, so the square is 1 + 1 = 2. Divide by 9. ∎
 - **Proposition 12.** Depending on the numbering of the Fano planes on the faces, Theorem 1 gives three types of 28-point
   simplices, with a group of 1, 7 or 49 diagonal symmetries. Numerically these are three separate 4-parameter families.
 
-All proofs are by hand, except those of Propositions 10 and 12, and 11 (b) uses a published computer-aided classification. We did not find Theorems 1, 5 and 8 in the literature, after a short search.
-We do not claim that the existence of simplices of 21 and 49 points is new.
+All proofs are by hand, except those of Propositions 10 and 12, and 11 (b) uses a published computer-aided classification. We did not find Theorems 1, 5 and 8 in the literature we searched; the search did not include MathSciNet, zbMATH or Google Scholar.
+The existence of 21-point tight simplices in HP⁵ was proved by Cohn, Kumar and Minton
+([arXiv:1308.3188](https://arxiv.org/abs/1308.3188), Table 4.4); 49 points in HP⁶ come from a SIC in C⁷.
 
 > Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed.
 
